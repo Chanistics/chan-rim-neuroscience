@@ -142,8 +142,9 @@ body[data-lang="ko"] .cv-list strong { line-height: 1.3; }
 
 .current-studies { background: var(--field-soft-deep); color: var(--field-black-ink); }
 .current-studies-heading { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: end; }
-.current-studies-heading h2 { grid-column: 1 / span 7; font-size: clamp(3.5rem, 7.4vw, 8rem); line-height: 0.88; letter-spacing: -0.055em; }
-.current-studies-heading > p { grid-column: 8 / -1; max-width: 28ch; padding-bottom: 0.2rem; color: var(--muted); font-size: clamp(1.75rem, 2.4vw, 2.25rem); line-height: 1.04; letter-spacing: -0.025em; }
+.current-studies-heading h2,
+.current-studies-heading > p { grid-column: 1 / -1; max-width: none; font-family: var(--font-editorial, inherit); font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 600; line-height: 0.96; letter-spacing: -0.045em; }
+.current-studies-heading > p { margin-top: 1.25rem; color: inherit; }
 .current-study { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: start; margin-top: clamp(6rem, 12vw, 12rem); }
 .current-study-copy { grid-column: 1 / span 4; padding-top: clamp(1.2rem, 2vw, 2rem); }
 .current-study-copy h3 { font-size: clamp(2.4rem, 3.6vw, 4.15rem); line-height: 0.96; letter-spacing: -0.045em; }
@@ -380,8 +381,8 @@ body[data-lang="ko"] .cv-list strong { line-height: 1.3; }
   .research-focus-long h3 { font-size: 2.15rem; }
   .research-focus p { font-size: 1.2rem; }
   .current-studies-heading { display: block; }
-  .current-studies-heading h2 { font-size: clamp(3.1rem, 14vw, 5rem); }
-  .current-studies-heading > p { margin-top: 1.25rem; max-width: 22ch; font-size: 1.5rem; }
+  .current-studies-heading h2,
+  .current-studies-heading > p { max-width: none; font-size: 1.5rem; line-height: 1; }
   .current-study { display: flex; flex-direction: column; gap: 2rem; margin-top: 5.5rem; }
   .current-study-copy { width: 100%; }
   .current-study-copy h3 { font-size: 2.65rem; }
