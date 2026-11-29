@@ -116,8 +116,7 @@ function setupCollapsibleChapters() {
 
   const definitions = [
     { key: "profile", label: isKorean ? "소개" : "Profile", sections: [profile], open: false },
-    { key: "research", label: isKorean ? "연구" : "Research", sections: [research, lifespan], open: true },
-    { key: "current", label: isKorean ? "현재 연구" : "Current studies", sections: [currentStudies], open: true },
+    { key: "research", label: isKorean ? "연구" : "Research", sections: [research, lifespan, currentStudies], open: true },
     { key: "papers", label: isKorean ? "논문" : "Papers", sections: [papers], open: true },
   ].map((group) => ({ ...group, sections: group.sections.filter(Boolean) })).filter((group) => group.sections.length);
 
